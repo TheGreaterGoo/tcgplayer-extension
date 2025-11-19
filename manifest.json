@@ -1,0 +1,24 @@
+{
+  "name": "TCG Player Cart Optimizer",
+  "description": "Cart optimizer for the website TCG Player",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popups/hello.html",
+    "default_icon": "images/cart-16.png"
+  },
+  "icons": {
+    "16": "images/cart-16.png",
+    "32": "images/cart-32.png",
+    "48": "images/cart-48.png",
+    "128": "images/cart-128.png"
+  },
+  "content_scripts": [
+    {
+      "js": ["dist/content.js"],
+      "matches": [
+        "https://www.tcgplayer.com/*"
+      ]
+    }
+  ]
+}

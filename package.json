@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "build": "tsc --watch"
+  },
+  "dependencies": {
+    "chrome-types": "^0.1.389"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0"
+  }
+}
